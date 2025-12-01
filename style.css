@@ -1,0 +1,258 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+    background-color: #fffefa;
+}
+
+/* common class */
+
+.container {
+    width: 87.5%;
+    margin: 0 auto;
+}
+
+.btn {
+    background-color: #872BFF;
+    padding: 16px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 11px 31px 0 #8C8C8C;
+    margin-right: 20px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.btn:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid #872bff;
+}
+
+
+.down-btn {
+    background-color: #fff;
+    color: black;
+    padding: 16px 30px;
+    border: 1px solid #872bff;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 2px 5px 15px 0px #8C8C8C;
+}
+
+
+.heading {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.heading h4 {
+    text-transform: uppercase;
+    font-size: 22px;
+    letter-spacing: 4px;
+    color: #6A14DA;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.heading h2 {
+    font-size: 36px;
+}
+
+.card-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.card {
+    text-align: center;
+    padding: 40px;
+    background-color: #fff;
+    /* border: 1px solid blue; */
+    width: 320px;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 16px;
+}
+
+.card * {
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 22px;
+    font-weight: bolder;
+}
+
+.card p {
+    font-size: 16px;
+    color: #0d1321;
+}
+
+.card a {
+    color: black;
+    font-weight: bold;
+}
+
+.project-card {
+    padding: 48px;
+    background-color: #fff;
+    border: 1px solid #872BFF;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.project-img img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+.project-content h3 {
+    font-size: 30px;
+}
+
+.project-content p {
+    color: #0E0E0E70;
+}
+
+.project-content * {
+    margin-bottom: 20px;
+}
+
+.brand {
+    padding: 40px;
+    background-color: white;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 16px;
+    width: 230px;
+    height: 140px;
+    cursor: pointer;
+    transition: all 0.4s;
+}
+
+.brand img{
+    height: 50px;
+    width: 150px;
+}
+
+.brand:hover{
+    padding: 30px;
+    background-color: #6A14DA;
+    color: white;
+    box-shadow: 0 4px 4px #00000025;
+}
+
+
+
+
+#hero {
+    background-image: url(images/Hero-bg.png);
+    padding-top: 20px;
+    /* background-repeat: no-repeat;*/
+    /* background-size: cover; */
+    background-size: 500px;
+    margin-bottom: 100px;
+}
+
+#hero-container {
+    display: flex;
+    width: 87.5%;
+    margin: 0 auto;
+    align-items: end;
+    justify-content: space-between;
+    gap: 40px;
+    /* padding-right: 20px ; */
+}
+
+#hero-content {
+    padding-bottom: 100px;
+}
+
+#hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+#hero-content h1 span {
+    color: #872bff;
+}
+
+#hero-content p {
+    font-size: 16px;
+    color: #8A8A8A;
+    font-weight: 500px;
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+
+
+#hero-images img {
+    width: 450px;
+    vertical-align: middle;
+}
+
+
+
+#projects,
+#skill,
+#experience {
+    margin-bottom: 150px;
+}
+
+
+.company-card {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn-container {
+    text-align: center;
+    padding: 60px 0;
+}
+
+footer{
+    background-color: #dadad9;
+    padding: 30px;
+}
+
+.footer{
+    width: 87.5%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    /* border-top: 1px solid #872BFF30; */
+}
+
+
+
+.footer p{
+    font-size: 16px;
+    color: #5B5757;
+ 
+}
+
+.icon-side{
+    display: flex;
+    /* margin-bottom: 15px; */
+}
+.icon-side img{
+    /* height: 20px;
+    width: 40px; */
+    padding-left:15px ;
+    cursor: pointer;
+}
